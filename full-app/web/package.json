@@ -4,8 +4,8 @@
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "dev": "node --watch src/index.ts",
+    "start": "node src/index.ts"
   },
   "keywords": [],
   "author": "",
